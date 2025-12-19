@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HerSpace Fitness | Creative</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+  <nav class="topnav">
+    <a class="logo" href="index.html">HerSpace Fitness</a>
+    <a href="index.html">About</a>
+    <a href="register.html">Membership</a>
+    <a href="creative.html">Creative</a>
+    <a class="cta" href="index.html#book">Book a class</a>
+  </nav>
+
+  <section class="hero hero-small">
+    <h1>Studio Vibes</h1>
+    <p>Take a peek inside our space + try a simple “Workout of the Day” (demo).</p>
+
+    <div class="hero-values">
+      <span>Calm</span>
+      <span>Cozy</span>
+      <span>Community</span>
+    </div>
+  </section>
+</header>
+
+<main class="container">
+
+  <!-- TOP ROW: LEFT IMAGE + RIGHT TEXT CARD -->
+  <section class="grid-2 creative-top">
+
+    <div class="card creative-photo">
+      <img src="gym4.jpg" alt="HerSpace studio view" />
+    </div>
+
+    <div class="card creative-copy">
+      <h2>Studio Mood</h2>
+      <p>
+        Our space is designed to feel calm and welcoming — soft lighting,
+        open floor, and beginner-friendly energy.
+      </p>
+
+      <div class="tagline-box">
+        <p class="tagline">Gentle strength, every day</p>
+        <p class="tagline muted">Built for comfort and confidence</p>
+      </div>
+
+      <ul class="clean-list">
+        <li>Quiet training zones</li>
+        <li>Comfort-first environment</li>
+        <li>Community-led classes</li>
+      </ul>
+
+      <p class="muted">Tip: Scroll down for today’s workout.</p>
+    </div>
+
+  </section>
+
+  <!-- MIDDLE: WIDE BANNER IMAGE -->
+  <section class="card banner-card">
+    <img src="gym5.jpg" alt="Training moment banner" />
+  </section>
+
+  <!-- BOTTOM: ONE TEXT BOX (Workout of the Day) -->
+  <section class="card creative-feature">
+    <h2>Workout of the Day</h2>
+    <p class="muted">Click to generate a simple beginner-friendly routine (demo).</p>
+
+    <button id="wodBtn" type="button">Generate Workout</button>
+
+    <div id="wodOutput" class="wod-output"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2025 HerSpace Fitness • A space for women to move freely</p>
+</footer>
+
+</body>
+</html>

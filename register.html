@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HerSpace Fitness | Membership</title>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="topnav">
+            <a class="logo" href="index.html">HerSpace Fitness</a>
+            <a href="index.html">About</a>
+            <a href="register.html">Membership</a>
+            <a href="creative.html">Creative</a>
+            <a class="cta" href="index.html#book">Book a class</a>
+        </nav>
+
+        <!-- HERO -->
+        <section class="hero hero-small">
+            <h1>Membership Registration</h1>
+            <p>Join HerSpace — a calm, supportive space for women to train confidently.</p>
+        </section>
+    </header>
+
+    <main class="container">
+
+        <!-- WIREFRAME GRID -->
+        <section class="grid-2 grid-main">
+
+            <!-- LEFT COLUMN (IMAGE + TEXT STACKED) -->
+            <div class="card">
+
+                <!-- IMAGE (top half like wireframe) -->
+                <img src="gym2.jpg" alt="HerSpace Fitness studio" style="
+          width: 100%;
+          height: 220px;
+          object-fit: cover;
+          border-radius: 12px;
+          margin-bottom: 16px;
+        " />
+
+                <h2>Why HerSpace?</h2>
+
+                <p>
+                    HerSpace Fitness is a girls-only gym built to feel welcoming, cozy,
+                    and pressure-free. We focus on comfort, confidence, and community —
+                    so every member feels supported from day one.
+                </p>
+
+                <!-- Soft taglines -->
+                <p class="tagline-group">
+                    <span class="tag">No pressure. Just progress.</span>
+                    <span class="tag">All levels welcome</span>
+                    <span class="tag">Move at your pace</span>
+                    <span class="tag">Strength without judgment</span>
+                </p>
+
+                <p>
+                    Whether you’re brand new to fitness or returning after a break,
+                    HerSpace offers a calm environment where progress feels achievable
+                    and empowering.
+                </p>
+
+                <h3>Membership Includes</h3>
+                <ul>
+                    <li>Beginner-friendly training</li>
+                    <li>Group classes + open gym access</li>
+                    <li>Quiet, calm studio environment</li>
+                </ul>
+
+                <p class="muted">
+                    Tip: Use a valid email address and a 10-digit phone number when signing up.
+                </p>
+
+
+            </div>
+
+            <!-- RIGHT COLUMN (FORM) -->
+            <div class="card">
+
+                <h2>Sign Up</h2>
+                <p class="muted">All fields are required.</p>
+
+                <form id="regForm" novalidate>
+
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" />
+                    <small class="error" id="err-fullName"></small>
+
+                    <label for="email">Email Address</label>
+                    <input type="text" id="email" />
+                    <small class="error" id="err-email"></small>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" placeholder="example: 5551234567" />
+                    <small class="error" id="err-phone"></small>
+
+                    <label for="age">Age</label>
+                    <input type="text" id="age" />
+                    <small class="error" id="err-age"></small>
+
+                    <label for="membershipType">Membership Type</label>
+                    <select id="membershipType">
+                        <option value="">Select one</option>
+                        <option value="starter">Starter (2 classes/week)</option>
+                        <option value="standard">Standard (Unlimited)</option>
+                        <option value="premium">Premium (Unlimited + extras)</option>
+                    </select>
+                    <small class="error" id="err-membershipType"></small>
+
+                    <label for="goals">Fitness Goals</label>
+                    <textarea id="goals" rows="4"></textarea>
+                    <small class="error" id="err-goals"></small>
+
+                    <div class="form-actions">
+                        <button type="submit">Submit</button>
+                        <button type="reset" class="btn-ghost">Clear</button>
+                    </div>
+
+                    <p id="formSuccess" class="msg success"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 HerSpace Fitness • A space for women to move freely</p>
+    </footer>
+
+</body>
+
+</html>
